@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+  scroll-behavior: smooth;
+  background: #fafafa;
+  color: #333;
+}
+
+.hero-pastel {
+  background: linear-gradient(135deg, #ffe6e6 0%, #e6f7ff 100%);
+}
+.hero-pastel h1 {
+  color: #444;
+}
+
+.pastel-title {
+  font-weight: 700;
+  color: #555;
+  position: relative;
+}
+.pastel-title::before,
+.pastel-title::after {
+  content: '';
+  width: 40px;
+  height: 4px;
+  background: #a3d5ff;
+  position: absolute;
+  top: 50%;
+}
+.pastel-title::before { left: -50px; }
+.pastel-title::after  { right: -50px; }
+
+.pastel-card {
+  background: #fff;
+  border: 1px solid #dde;
+  border-radius: 8px;
+  transition: transform .2s, box-shadow .2s;
+}
+.pastel-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.pastel-icon { color: #a3d5ff; }
+.pastel-badge-active    { background: #c6f6d5; color: #2f855a; }
+.pastel-badge-completed { background: #bee3f8; color: #2b6cb0; }
+.pastel-badge-beta      { background: #fefcbf; color: #b7791f; }
+
+.pastel-btn {
+  background: #a3d5ff;
+  color: #fff;
+  border: none;
+}
+
+.pastel-btn-outline {
+  background: transparent;
+  color: #a3d5ff;
+  border: 1px solid #a3d5ff;
+}
+
+.about-img {
+  max-width: 200px;
+  object-fit: cover;
+}
+
+.card a {
+  color: #a3d5ff;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .hero-pastel h1 { font-size: 2rem; }
+  .pastel-title  { font-size: 1.75rem; }
+  .about-img     { max-width: 150px; }
+}
